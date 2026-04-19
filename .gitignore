@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+mlruns/
+runs/
+visualizations/
+*.pth
+mlflow.db
+fruit_images/
+*.zip
+*.7z
